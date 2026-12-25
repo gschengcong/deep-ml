@@ -15,18 +15,22 @@ def two_layer_mlp_forward(x, w1, b1, w2, b2):
     Returns:
         float: Scalar network output.
     """
-    model = torch.nn.Sequential(
-        nn.Linear(2, 2),
-        nn.ReLU(),
-        nn.Linear(2, 1)
-    )
+    # model = torch.nn.Sequential(
+    #     nn.Linear(2, 2),
+    #     nn.ReLU(),
+    #     nn.Linear(2, 1)
+    # )
 
-    with torch.no_grad():
-        model[0].weight.copy_(w1)
-        model[0].bias.copy_(b1)
-        model[2].weight.copy_(w2)
-        model[2].bias.copy_(b2)
+    # with torch.no_grad():
+    #     model[0].weight.copy_(w1)
+    #     model[0].bias.copy_(b1)
+    #     model[2].weight.copy_(w2)
+    #     model[2].bias.copy_(b2)
 
-        return model(x).item()
+    #     return model(x).item()
+    x = x @ w1.T + b1
+    x = torch.relu(x)
+    x = x @ w2.T + b2
+    return x.item()
 
     
