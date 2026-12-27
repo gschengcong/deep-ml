@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 2 problems · 0 labs · 0 math · 0 intuition
+**3** solved · 3 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-12-27 | [solution](problems/1227-numerically-stable-softmax) |
 | [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-12-25 | [solution](problems/1219-one-training-step) |
 | [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-12-25 | [solution](problems/1225-two-layer-mlp-forward-pass) |
 
