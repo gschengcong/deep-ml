@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:25:35.305Z",
+  "generated_at": "2026-12-27T00:33:24.263Z",
   "items": {
     "problem:1219": {
       "kind": "problem",
@@ -36,9 +36,9 @@
       "url": "https://www.deep-ml.com/problems/1227",
       "path": "problems/1227-numerically-stable-softmax",
       "first_solved_at": "2026-12-27T00:25:34.662Z",
-      "last_pushed_at": "2026-12-27T00:25:34.662Z",
+      "last_pushed_at": "2026-12-27T00:33:23.280Z",
       "language": "python",
-      "lines": 16
+      "lines": 20
     }
   }
 }
